@@ -1,6 +1,6 @@
 ## Hi, I'm Christopher Brum
 
-Backend & infrastructure engineer in Portland, OR. I build APIs, search, and the systems underneath them, with a DevOps bent. Former small business owner and musician.
+Full-stack software engineer with a DevOps bent living in Portland, OR. I build products end to end, from the UI to the APIs, search, and cloud setup underneath. Former small business owner and (occasional) musician.
 
 **Currently:** building **Belli**, a gut health app that helps people see how diet, lifestyle, and mental health shape their gut, and learn what their body actually needs.
 
